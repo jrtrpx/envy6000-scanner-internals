@@ -1,0 +1,7 @@
+﻿partition;offset_hex;size_hex;size_bytes;size_mib;label;writable
+mtd0;0x00000000;0x00020000;131072;0.125;Boot;no
+mtd1;0x00020000;0x009e0000;10354688;9.875;UpdatableLBI;no
+mtd2;0x00a00000;0x03ec0000;65798144;62.75;RootFS;no
+mtd3;0x048c0000;0x01320000;20054016;19.125;RWFS;yes
+mtd4;0x05be0000;0x01e40000;31719424;30.25;RecoveryRootFS;no
+mtd5;0x07a20000;0x005e0000;6160384;5.875;RecoveryLBI;no

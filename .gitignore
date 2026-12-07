@@ -1,0 +1,12 @@
+# never commit vendor material or anything read off a device
+*.elf
+*.bin
+*.raw
+*.ful
+*.har
+*.img
+rootfs/
+firmware/
+nvm/
+__pycache__/
+out/

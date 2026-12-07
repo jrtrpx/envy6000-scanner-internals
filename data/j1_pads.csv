@@ -1,0 +1,35 @@
+pad;dc_volts;r_to_gnd_kohm;observation;confidence
+A1;3.31;OL;boot and RTOS console transmit;V
+A2;0;0;ground;V
+A3;0.17;OL;open;V
+A4;0;OL;open;V
+A5;0;OL;open;V
+A6;3.31;0.76;common net with A7 and A8; function open;V measured / A function
+A7;3.31;0.76;common net with A6 and A8; function open;V measured / A function
+A8;3.31;0.76;common net with A6 and A7; function open;V measured / A function
+A9;0;OL;open;V
+A10;0;0;ground;V
+A11;0;0;ground;V
+A12;3.30;2.26;open;V
+A13;3.28;10.73;pull-up; tested as receive, no response;V tested / A function
+A14;3.31;OL;Linux console transmit ttyRS0;V
+A15;3.28;10.74;Linux console receive; echoes on A14 during boot; no prompt ever offered;V
+B1;3.28;10.73;pull-up; tested as receive, no response;V tested / A function
+B2;0;OL;open;V
+B3;0;OL;open;V
+B4;0;OL;open;V
+B5;0;OL;open;V
+B6;0;OL;open;V
+B7;3.26;15.73;noise and NUL only; not usable output;V
+B8;0.16;OL;open;V
+B9;0;OL;open;V
+B10;0;OL;open;V
+B11;0.16;OL;open;V
+B12;0.16;OL;open;V
+B13;0.16;OL;open;V
+B14;0.16;OL;open;V
+B15;3.31;OL;device event log transmit including sleep and wake; 115200 8N1;V observed / T port identity
+M1;;0;ground; wide edge pad;V
+M2;;0;ground; wide edge pad;V
+M3;;0;ground; wide edge pad; used as common return;V
+M4;;0;ground; wide edge pad;V
